@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mailmarshalspade.github.io/vylune-stutter-optimizer-dungeon-entry-freeze/sitemap.xml
